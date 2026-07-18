@@ -1,0 +1,4 @@
+telebot
+requests
+urllib3
+Flask
